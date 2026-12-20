@@ -6,6 +6,10 @@ A premium streetwear storefront concept built around curated collections, produc
 
 [Visit the DripHunter website](https://driphunter-frontend.vercel.app/)
 
+## Homepage Preview
+
+![DripHunter homepage screenshot](./driphunter-sc.png)
+
 ## Highlights
 
 - Product discovery through category and brand navigation.
